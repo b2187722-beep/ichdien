@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 1: Legal Services &amp; Litigation Management | ICH DIEN SOLUTIONS</title>
+    <meta name="description" content="ICH DIEN SOLUTIONS PRIVATE LIMITED - Comprehensive Legal Advisory: Litigation Management in NCLT, DRT, High Courts, 40+ Contracts Directory, Property Due Diligence, IPR Protection &amp; Govt Liaison.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="assets/images/ichdien-logo.png">
+</head>
+<body class="bg-white text-slate-800 antialiased font-sans" data-theme="legal">
+
+    <!-- Ambient Glassmorphism Logo Background Watermark -->
+    <div class="site-bg-watermark" aria-hidden="true"><img src="assets/images/ichdien-logo.png" alt=""></div>
+
+    <div class="spectrum-ribbon"></div>
+
+    
+    <!-- Clean Unified Law-Firm Header -->
+    <header class="vector-header" id="mainHeader">
+        <div class="w-full px-5 sm:px-8 lg:px-10 xl:px-14">
+            <div class="flex items-center justify-between h-24 sm:h-28 gap-3">
+
+                <!-- Enlarged Official Crest & Brand Wordmark -->
+                <a href="index.html" class="flex items-center gap-3.5 group flex-shrink-0">
+                    <img src="assets/images/ichdien-logo.png" alt="ICHDIEN SOLUTIONS Official Logo" class="w-20 h-20 sm:w-[96px] sm:h-[96px] object-contain flex-shrink-0 drop-shadow-sm group-hover:scale-105 transition-transform">
+                    <div class="flex flex-col">
+                        <span class="font-serif font-black text-2xl sm:text-[30px] tracking-tight text-slate-900 leading-none">ICH DIEN</span>
+                        <span class="text-[11px] uppercase tracking-[0.12em] text-purple-900 font-bold mt-1">LEGAL SERVICES &amp; LITIGATION</span>
+                    </div>
+                </a>
+
+                <!-- Simple Normal Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-0.5 xl:space-x-1" aria-label="Primary Navigation">
+                    <a href="index.html" class="nav-item !px-2 xl:!px-3 !text-[13px] xl:!text-[15px]">Home</a>
+                    <a href="legal-services.html" class="nav-item active !px-2 xl:!px-3 !text-[13px] xl:!text-[15px]">Legal Services</a>
+                    <a href="corporate-affairs.html" class="nav-item !px-2 xl:!px-3 !text-[13px] xl:!text-[15px]">Corporate</a>
+                    <a href="real-estate.html" class="nav-item !px-2 xl:!px-3 !text-[13px] xl:!text-[15px]">Real Estate</a>
+                    <a href="ipr.html" class="nav-item !px-2 xl:!px-3 !text-[13px] xl:!text-[15px]">IPR</a>
+                    <a href="education.html" class="nav-item !px-2 xl:!px-3 !text-[13px] xl:!text-[15px]">Education</a>
+                    <a href="finance.html" class="nav-item !px-2 xl:!px-3 !text-[13px] xl:!text-[15px]">Finance</a>
+                    <a href="about.html" class="nav-item !px-2 xl:!px-3 !text-[13px] xl:!text-[15px]">About</a>
+                    <a href="contact.html" class="nav-item !px-2 xl:!px-3 !text-[13px] xl:!text-[15px]">Contact</a>
+                </nav>
+
+                <!-- Single Clean CTA & Mobile Toggle -->
+                <div class="flex items-center gap-2.5 flex-shrink-0">
+                    <button type="button" data-open-consult class="header-cta-btn hidden md:inline-flex !py-2.5 !px-5">
+                        <span>Consult Us</span>
+                        <span>&rarr;</span>
+                    </button>
+                    <button id="mobileMenuBtn" class="lg:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100" aria-label="Toggle navigation menu" aria-expanded="false">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Simple Mobile Drawer -->
+        <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 bg-white/95 backdrop-blur-md px-5 pt-3 pb-6 space-y-1 shadow-xl">
+            <a href="index.html" class="block px-3.5 py-2.5 text-slate-700 hover:bg-slate-50 rounded-lg text-[15px]">Home</a>
+            <a href="legal-services.html" class="block px-3.5 py-2.5 font-bold text-blue-700 bg-blue-50 rounded-lg text-[15px]">Legal Services</a>
+            <a href="corporate-affairs.html" class="block px-3.5 py-2.5 text-slate-700 hover:bg-slate-50 rounded-lg text-[15px]">Corporate</a>
+            <a href="real-estate.html" class="block px-3.5 py-2.5 text-slate-700 hover:bg-slate-50 rounded-lg text-[15px]">Real Estate</a>
+            <a href="ipr.html" class="block px-3.5 py-2.5 text-slate-700 hover:bg-slate-50 rounded-lg text-[15px]">IPR</a>
+            <a href="education.html" class="block px-3.5 py-2.5 text-slate-700 hover:bg-slate-50 rounded-lg text-[15px]">Education</a>
+            <a href="finance.html" class="block px-3.5 py-2.5 text-slate-700 hover:bg-slate-50 rounded-lg text-[15px]">Finance</a>
+            <a href="about.html" class="block px-3.5 py-2.5 text-slate-700 hover:bg-slate-50 rounded-lg text-[15px]">About</a>
+            <a href="contact.html" class="block px-3.5 py-2.5 text-slate-700 hover:bg-slate-50 rounded-lg text-[15px]">Contact</a>
+            <div class="pt-3 grid grid-cols-2 gap-2">
+                <button type="button" data-open-consult class="py-2.5 px-3 rounded-lg bg-blue-700 text-white text-sm font-bold text-center">Consult Us</button>
+                <a href="https://wa.me/919354052787" target="_blank" class="py-2.5 px-3 rounded-lg bg-emerald-600 text-white text-sm font-bold text-center">WhatsApp</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Luminous Split Hero — Sapphire & Ivory Theme -->
+    <section class="relative hero-light-legal border-b border-slate-200 overflow-hidden">
+        <div class="hero-glass-orb" aria-hidden="true"><img src="assets/images/ichdien-logo.png" alt=""></div>
+        <div class="w-full px-5 sm:px-8 lg:px-12 xl:px-16 py-12 sm:py-16 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-6 space-y-5">
+                    <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100 border border-blue-200 text-blue-800 text-sm font-extrabold uppercase tracking-widest">
+                        <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                        MODULE 01 &bull; LITIGATION &amp; 42 CONTRACTS DESK
+                    </span>
+                    <h1 class="text-3xl sm:text-5xl font-serif font-bold text-slate-900 tracking-tight leading-tight">
+                        Legal Services &amp;<br><span class="text-blue-700">Litigation Management</span>
+                    </h1>
+                    <p class="text-slate-600 text-base sm:text-lg leading-relaxed font-normal">
+                        Judicial advocacy across Civil, Criminal, Commercial, NCLT/NCLAT, DRT, SARFAESI, RERA, PMLA &amp; IPR forums alongside complete drafting &amp; vetting across 42 contract classes.
+                    </p>
+                    <div class="pt-2 flex flex-wrap items-center gap-4">
+                        <a href="#litigation" class="editorial-link text-sm"><span>Litigation Categories</span><span>&rarr;</span></a>
+                        <a href="#contracts" class="px-4 py-2 rounded-lg bg-blue-700 hover:bg-blue-800 text-white font-bold text-sm flex items-center gap-1.5 transition-all shadow-md">42 Contracts Directory &rarr;</a>
+                        <a href="index.html#statutory-checker" class="px-4 py-2 rounded-lg bg-rose-50 hover:bg-rose-100 border border-rose-200 text-rose-800 font-bold text-sm transition-all">Statutory Deadline Checker &rarr;</a>
+                    </div>
+                </div>
+                <div class="lg:col-span-6">
+                    <div class="hero-photo-frame aspect-[16/10] group">
+                        <img src="assets/images/courtroom-advocacy.jpg" alt="Courtroom Podium and Scales of Justice" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Law Firm Practice Strip -->
+    <section class="py-10 bg-slate-50/80 backdrop-blur-[2px] border-b border-slate-200">
+        <div class="w-full px-5 sm:px-8 lg:px-12 xl:px-16 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm flex items-center gap-4 p-3">
+                <img loading="lazy" src="assets/images/courtroom-advocacy.jpg" alt="Courtroom Litigation Advocacy" class="w-24 h-20 object-cover rounded-lg flex-shrink-0">
+                <div>
+                    <div class="text-xs font-bold uppercase tracking-wider text-blue-700">Courts &amp; Tribunals</div>
+                    <div class="font-serif font-bold text-[15px] text-slate-900">NCLT, DRT, High Courts &amp; RERA</div>
+                    <a href="#litigation" class="text-xs sm:text-[13px] font-bold text-blue-700 hover:underline">View 9 Practice Areas &rarr;</a>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm flex items-center gap-4 p-3">
+                <img loading="lazy" src="assets/images/contract-signing.jpg" alt="Conveyancing Deeds and Contracts" class="w-24 h-20 object-cover rounded-lg flex-shrink-0">
+                <div>
+                    <div class="text-xs font-bold uppercase tracking-wider text-rose-700">Deeds &amp; Vetting</div>
+                    <div class="font-serif font-bold text-[15px] text-slate-900">42 National &amp; Int&rsquo;l Agreements</div>
+                    <a href="#contracts" class="text-xs sm:text-[13px] font-bold text-rose-700 hover:underline">Search Contracts Vault &rarr;</a>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm flex items-center gap-4 p-3">
+                <img loading="lazy" src="assets/images/hero-chambers.jpg" alt="Urgent Notice Relief and Statutory Deadlines" class="w-24 h-20 object-cover rounded-lg flex-shrink-0">
+                <div>
+                    <div class="text-xs font-bold uppercase tracking-wider text-rose-700">Statutory Clocks</div>
+                    <div class="font-serif font-bold text-[15px] text-slate-900">NI 138, SARFAESI &amp; IBC Deadlines</div>
+                    <a href="index.html#statutory-checker" class="text-xs sm:text-[13px] font-bold text-rose-700 hover:underline">Check Notice Clocks &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section A: Litigation Management Grid -->
+    <section id="litigation" class="py-20 sm:py-24 bg-white/85 backdrop-blur-[2px] border-b border-slate-200">
+        <div class="w-full px-5 sm:px-8 lg:px-12 xl:px-16">
+            <div class="max-w-4xl mb-8">
+                <p class="text-[15px] text-slate-600 leading-relaxed font-normal">Strategic representation across trial courts, specialized tribunals, High Courts, and appellate authorities nationwide.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="practice-card practice-card-blue card-top-blue rounded-xl">
+                    <span class="text-xs font-bold text-blue-700 uppercase tracking-widest block mb-2">01 / CIVIL LAW</span>
+                    <h4 class="font-serif font-bold text-slate-900 text-lg mb-2">Civil &amp; Property Matters</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed flex-1">Title declarations, partition suits, specific performance, permanent &amp; temporary injunctions, eviction, and property litigation.</p>
+                    <div class="mt-4 pt-3 border-t border-slate-100">
+                        <a href="contact.html" class="text-sm font-bold text-blue-700 flex items-center gap-1 hover:underline">Consult Now &rarr;</a>
+                    </div>
+                </div>
+                <div class="practice-card practice-card-blue card-top-blue rounded-xl">
+                    <span class="text-xs font-bold text-blue-700 uppercase tracking-widest block mb-2">02 / CORPORATE</span>
+                    <h4 class="font-serif font-bold text-slate-900 text-lg mb-2">Commercial Disputes &amp; Arbitration</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed flex-1">Breach of commercial contracts, corporate &amp; shareholder disputes, domestic &amp; international arbitrations (Sec 9, 11, 34).</p>
+                    <div class="mt-4 pt-3 border-t border-slate-100">
+                        <a href="contact.html" class="text-sm font-bold text-blue-700 flex items-center gap-1 hover:underline">Consult Now &rarr;</a>
+                    </div>
+                </div>
+                <div class="practice-card practice-card-blue card-top-blue rounded-xl">
+                    <span class="text-xs font-bold text-blue-700 uppercase tracking-widest block mb-2">03 / INSOLVENCY</span>
+                    <h4 class="font-serif font-bold text-slate-900 text-lg mb-2">NCLT &amp; NCLAT (IBC Cases)</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed flex-1">Corporate Insolvency Resolution Process (CIRP), Section 7, 9 &amp; 10 IBC petitions, liquidation defense, and appellate hearings.</p>
+                    <div class="mt-4 pt-3 border-t border-slate-100">
+                        <a href="contact.html" class="text-sm font-bold text-blue-700 flex items-center gap-1 hover:underline">Consult Now &rarr;</a>
+                    </div>
+                </div>
+                <div class="practice-card practice-card-blue card-top-blue rounded-xl">
+                    <span class="text-xs font-bold text-blue-700 uppercase tracking-widest block mb-2">04 / BANKING RECOVERY</span>
+                    <h4 class="font-serif font-bold text-slate-900 text-lg mb-2">SARFAESI &amp; DRT / DRAT</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed flex-1">Debt Recovery Tribunals, Section 13(2) &amp; 13(4) challenges, auction stay petitions, recovery representation &amp; settlements.</p>
+                    <div class="mt-4 pt-3 border-t border-slate-100">
+                        <a href="contact.html" class="text-sm font-bold text-blue-700 flex items-center gap-1 hover:underline">Consult Now &rarr;</a>
+                    </div>
+                </div>
+                <div class="practice-card practice-card-blue card-top-blue rounded-xl">
+                    <span class="text-xs font-bold text-blue-700 uppercase tracking-widest block mb-2">05 / NI ACT</span>
+                    <h4 class="font-serif font-bold text-slate-900 text-lg mb-2">NI Act (Cheque Bounce) &amp; Recovery</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed flex-1">Banking &amp; NI Act Sec 138/141 statutory demand notices, criminal complaints, summary recovery suits (Order 37 CPC) &amp; executions.</p>
+                    <div class="mt-4 pt-3 border-t border-slate-100">
+                        <a href="contact.html" class="text-sm font-bold text-blue-700 flex items-center gap-1 hover:underline">Consult Now &rarr;</a>
+                    </div>
+                </div>
+                <div class="practice-card practice-card-blue card-top-blue rounded-xl">
+                    <span class="text-xs font-bold text-blue-700 uppercase tracking-widest block mb-2">06 / CONSUMER &amp; RERA</span>
+                    <h4 class="font-serif font-bold text-slate-900 text-lg mb-2">RERA &amp; Consumer Cases</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed flex-1">RERA &amp; property related disputes, builder-buyer claims, compensation petitions &amp; consumer cases across District, State &amp; NCDRC.</p>
+                    <div class="mt-4 pt-3 border-t border-slate-100">
+                        <a href="contact.html" class="text-sm font-bold text-blue-700 flex items-center gap-1 hover:underline">Consult Now &rarr;</a>
+                    </div>
+                </div>
+                <div class="practice-card practice-card-wine card-top-wine rounded-xl">
+                    <span class="text-xs font-bold text-rose-700 uppercase tracking-widest block mb-2">07 / WHITE-COLLAR</span>
+                    <h4 class="font-serif font-bold text-slate-900 text-lg mb-2">Criminal, PMLA &amp; Narcotics</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed flex-1">Economic offences, white-collar crimes, PMLA attachment appeals, Narcotics (NDPS), quashing &amp; anticipatory bail matters.</p>
+                    <div class="mt-4 pt-3 border-t border-slate-100">
+                        <a href="contact.html" class="text-sm font-bold text-rose-700 flex items-center gap-1 hover:underline">Consult Now &rarr;</a>
+                    </div>
+                </div>
+                <div class="practice-card practice-card-emerald card-top-emerald rounded-xl">
+                    <span class="text-xs font-bold text-emerald-700 uppercase tracking-widest block mb-2">08 / REGULATORY</span>
+                    <h4 class="font-serif font-bold text-slate-900 text-lg mb-2">NGT &amp; Labour Laws Matters</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed flex-1">National Green Tribunal (NGT) environmental compliance litigation, industrial disputes, service &amp; labour law representation.</p>
+                    <div class="mt-4 pt-3 border-t border-slate-100">
+                        <a href="contact.html" class="text-sm font-bold text-emerald-700 flex items-center gap-1 hover:underline">Consult Now &rarr;</a>
+                    </div>
+                </div>
+                <div class="practice-card practice-card-amber card-top-amber rounded-xl">
+                    <span class="text-xs font-bold text-amber-700 uppercase tracking-widest block mb-2">09 / IPR &amp; ANTITRUST</span>
+                    <h4 class="font-serif font-bold text-slate-900 text-lg mb-2">IPR &amp; Competition Law Disputes</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed flex-1">Trademark infringement, copyright enforcement, passing-off injunctions, domain disputes &amp; CCI competition law matters.</p>
+                    <div class="mt-4 pt-3 border-t border-slate-100">
+                        <a href="contact.html" class="text-sm font-bold text-amber-700 flex items-center gap-1 hover:underline">Consult Now &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section B: Full 42-Document Contracts Directory -->
+    <section id="contracts" class="py-20 sm:py-24 bg-blue-50/40 border-b border-slate-200">
+        <div class="w-full px-5 sm:px-8 lg:px-12 xl:px-16">
+            <div class="max-w-4xl mb-8">
+                <p class="text-[15px] text-slate-600 leading-relaxed font-normal">Drafting, vetting, reviewing, negotiation, and execution of all national and international contracts, deeds, transactional &amp; tender documents:</p>
+            </div>
+
+            <!-- Search & Filter -->
+            <div class="bg-white p-6 border border-slate-200 rounded-xl mb-10 space-y-4 shadow-sm">
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div class="relative w-full sm:w-96">
+                        <input type="text" id="contractSearch" placeholder="Search any agreement (e.g. JDA, BTS, M&A, Hospital, PPA, Will)..." class="w-full pl-10 pr-4 py-2.5 border border-slate-200 rounded-lg focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200 text-sm sm:text-base transition-all">
+                        <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                    </div>
+                    <div id="contractCountBadge" class="text-sm font-bold text-blue-800 bg-blue-100 border border-blue-200 px-3 py-1.5 rounded-lg">42 Documents Available</div>
+                </div>
+                <div class="flex flex-wrap items-center gap-2 pt-3 border-t border-slate-100">
+                    <button type="button" class="contract-filter-btn active px-3 py-1.5 text-sm font-semibold rounded-lg transition-all" data-category="all">All Documents</button>
+                    <button type="button" class="contract-filter-btn px-3 py-1.5 text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-blue-50 hover:text-blue-700 rounded-lg transition-all" data-category="realestate">Real Estate &amp; Deeds</button>
+                    <button type="button" class="contract-filter-btn px-3 py-1.5 text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-emerald-50 hover:text-emerald-700 rounded-lg transition-all" data-category="corporate">Corporate, M&amp;A &amp; Finance</button>
+                    <button type="button" class="contract-filter-btn px-3 py-1.5 text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-amber-50 hover:text-amber-700 rounded-lg transition-all" data-category="commercial">Commercial, Franchise &amp; Ops</button>
+                    <button type="button" class="contract-filter-btn px-3 py-1.5 text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-rose-50 hover:text-rose-700 rounded-lg transition-all" data-category="infra">Infra, Power &amp; Healthcare</button>
+                    <button type="button" class="contract-filter-btn px-3 py-1.5 text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-indigo-50 hover:text-indigo-700 rounded-lg transition-all" data-category="ipr">Tech, IPR &amp; Publishing</button>
+                </div>
+            </div>
+
+            <!-- Contracts Grid (42 Items) -->
+            <div id="contractsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+                <!-- 1. Lease Deed -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-blue-300 hover:shadow-md transition-all" data-category="realestate" data-title="Lease Deed" data-category-label="Real Estate & Deeds" data-tags="lease deed commercial residential stamp" data-desc="Comprehensive registered lease deeds defining lock-in period, escalation, maintenance, termination & handover terms." data-scope="Registration compliance, stamp duty structuring, lock-in security, force majeure.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-blue-100 text-blue-800 uppercase tracking-widest mb-2">REAL ESTATE</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Lease Deed</h4><p class="text-sm text-slate-500">Registered long-term commercial &amp; residential leases with lock-in, escalation &amp; deposit safeguards.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-blue-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 2. Leave & License -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-blue-300 hover:shadow-md transition-all" data-category="realestate" data-title="Leave & License Agreement" data-category-label="Real Estate & Deeds" data-tags="leave license rent tenant notice" data-desc="Revocable license agreements for residential or commercial occupancy with stamp duty & police intimation compliance." data-scope="Non-tenancy protection, revocable license clause, security deposit refund mechanism.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-blue-100 text-blue-800 uppercase tracking-widest mb-2">REAL ESTATE</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Leave &amp; License Agreement</h4><p class="text-sm text-slate-500">Revocable occupancy licenses with stamp duty optimization and statutory notice terms.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-blue-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 3. Built-to-Suit Lease Deed -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-blue-300 hover:shadow-md transition-all" data-category="realestate" data-title="Built-to-Suit (BTS) Lease Deed" data-category-label="Real Estate & Deeds" data-tags="bts built to suit lease warehouse office" data-desc="Bespoke commercial developments leased with construction milestones, fit-out periods, and handover acceptance tests." data-scope="Custom technical specs, liquidated damages for delay, long-term lock-in & renewal.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-blue-100 text-blue-800 uppercase tracking-widest mb-2">COMMERCIAL LEASING</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Built-to-Suit (BTS) Lease Deed</h4><p class="text-sm text-slate-500">Bespoke commercial builds with development milestones, fit-out windows &amp; lock-ins.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-blue-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 4. JDA -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-blue-300 hover:shadow-md transition-all" data-category="realestate" data-title="Joint Development Agreement (JDA)" data-category-label="Real Estate & Deeds" data-tags="jda landowner developer revenue sharing" data-desc="Landowner and developer structuring defining area/revenue sharing ratio, RERA obligations, and completion schedules." data-scope="Area allocation matrix, RERA promoter liability sharing, mortgage consent, arbitration.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-blue-100 text-blue-800 uppercase tracking-widest mb-2">REAL ESTATE</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Joint Development Agreement (JDA)</h4><p class="text-sm text-slate-500">Landowner &amp; builder sharing ratios, construction milestones &amp; RERA responsibility allocation.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-blue-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 5. Builder Buyer Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-blue-300 hover:shadow-md transition-all" data-category="realestate" data-title="Builder Buyer Agreement" data-category-label="Real Estate & Deeds" data-tags="builder buyer bba rera unit allotment" data-desc="RERA-compliant agreements for sale/purchase of residential &amp; commercial units protecting allotment, payment schedules &amp; possession." data-scope="RERA Model Agreement alignment, carpet area specification, delay penalty &amp; defect liability.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-blue-100 text-blue-800 uppercase tracking-widest mb-2">RERA SALES</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Builder Buyer Agreement</h4><p class="text-sm text-slate-500">RERA-aligned unit sale contracts defining carpet area, payment tranches &amp; possession covenants.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-blue-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 6. Sale Deed / Conveyance Deed -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-blue-300 hover:shadow-md transition-all" data-category="realestate" data-title="Sale Deed / Conveyance Deed" data-category-label="Real Estate & Deeds" data-tags="sale deed conveyance title transfer sub registrar" data-desc="Absolute title transfer instruments registered before Sub-Registrar with prior title recital, consideration &amp; indemnities." data-scope="Clean title warranty, encumbrance clearance, mutation undertaking, TDS &amp; stamp compliance.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-blue-100 text-blue-800 uppercase tracking-widest mb-2">CONVEYANCING</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Sale Deed / Conveyance Deed</h4><p class="text-sm text-slate-500">Absolute property transfer deeds with title indemnities, mutation &amp; Sub-Registrar registration.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-blue-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 7. Assignment Deed -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-blue-300 hover:shadow-md transition-all" data-category="realestate" data-title="Assignment Deed" data-category-label="Real Estate & Deeds" data-tags="assignment deed transfer rights leasehold" data-desc="Transfer of contractual, leasehold, trademark, or debt recovery rights from assignor to assignee with statutory consent." data-scope="Scope of assigned rights, consideration, representations, third-party consent clauses.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-blue-100 text-blue-800 uppercase tracking-widest mb-2">TRANSFER OF RIGHTS</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Assignment Deed</h4><p class="text-sm text-slate-500">Legally binding transfer of leasehold, contractual, or proprietary interests &amp; receivables.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-blue-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 8. Allotment Letter -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-blue-300 hover:shadow-md transition-all" data-category="realestate" data-title="Allotment Letter" data-category-label="Real Estate & Deeds" data-tags="allotment letter unit booking real estate" data-desc="Formal provisional and confirmed unit allotment letters issued by developers specifying unit specifications and payment terms." data-scope="Unit demarcation, consideration breakup, forfeiture rules, conversion to formal agreement.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-blue-100 text-blue-800 uppercase tracking-widest mb-2">REAL ESTATE</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Allotment Letter</h4><p class="text-sm text-slate-500">Statutory unit allotment instruments specifying plot/flat metrics &amp; schedule of installments.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-blue-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 9. Gift Deed -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-blue-300 hover:shadow-md transition-all" data-category="realestate" data-title="Gift Deed" data-category-label="Real Estate & Deeds" data-tags="gift deed family asset transfer" data-desc="Voluntary transfer of movable or immovable property without consideration under Transfer of Property Act, 1882." data-scope="Family blood-relation stamp rebates, acceptance recording, irrevocability &amp; delivery clauses.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-blue-100 text-blue-800 uppercase tracking-widest mb-2">ESTATE TRANSFER</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Gift Deed</h4><p class="text-sm text-slate-500">Registered family or institutional asset transfers with Section 122 TPA validity.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-blue-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 10. Mortgage Deed -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-blue-300 hover:shadow-md transition-all" data-category="realestate" data-title="Mortgage Deed" data-category-label="Real Estate & Deeds" data-tags="mortgage deed collateral charge bank security" data-desc="Simple, equitable, or English mortgage deeds creating security interest over immovable assets for credit facilities." data-scope="Charge registration (CERSAI/ROC CHG-1), redemption terms, enforcement remedies.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-blue-100 text-blue-800 uppercase tracking-widest mb-2">SECURITY INSTRUMENT</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Mortgage Deed</h4><p class="text-sm text-slate-500">Property security instruments creating valid charges for banks, NBFCs &amp; private lenders.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-blue-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 11. JVA -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-emerald-300 hover:shadow-md transition-all" data-category="corporate" data-title="Joint Venture Agreement (JVA)" data-category-label="Corporate & M&A" data-tags="jva equity board deadlock shareholders" data-desc="Joint venture structuring covering capital contributions, board seats, reserved matters, deadlock resolution &amp; exit paths." data-scope="Shareholding rights, drag/tag-along, non-compete, valuation at exit.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-emerald-100 text-emerald-800 uppercase tracking-widest mb-2">CORPORATE</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Joint Venture Agreement (JVA)</h4><p class="text-sm text-slate-500">Equity ratio, governance rights, deadlock mechanisms &amp; exit structuring for domestic/foreign JVs.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-emerald-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 12. M&A -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-emerald-300 hover:shadow-md transition-all" data-category="corporate" data-title="Merger & Acquisition (M&A) Agreement" data-category-label="Corporate & M&A" data-tags="m&a merger acquisition slump sale" data-desc="Comprehensive transactional contracts for mergers, slump sales, asset acquisitions, reps &amp; warranties &amp; indemnities." data-scope="Conditions precedent, escrow holdbacks, NCLT scheme alignment, non-solicitation.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-emerald-100 text-emerald-800 uppercase tracking-widest mb-2">M&amp;A TRANSACTIONS</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Merger &amp; Acquisition (M&amp;A) Agreement</h4><p class="text-sm text-slate-500">Business &amp; asset acquisitions, slump sales, reps &amp; warranties &amp; indemnity caps.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-emerald-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 13. SPA -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-emerald-300 hover:shadow-md transition-all" data-category="corporate" data-title="Share Purchase Agreement (SPA)" data-category-label="Corporate & M&A" data-tags="spa share transfer equity closing" data-desc="Equity acquisition contracts specifying share valuation, tranche closings, FEMA pricing &amp; seller disclosures." data-scope="Completion mechanics, disclosure letter, SH-4 transfer compliance, tax indemnities.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-emerald-100 text-emerald-800 uppercase tracking-widest mb-2">EQUITY TRANSFER</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Share Purchase Agreement (SPA)</h4><p class="text-sm text-slate-500">Share acquisition covenants, valuation adjustments, conditions precedent &amp; warranties.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-emerald-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 14. MOU / LOI -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-emerald-300 hover:shadow-md transition-all" data-category="corporate" data-title="MOU / Letter of Intent (LOI)" data-category-label="Corporate & M&A" data-tags="mou loi memorandum understanding letter intent" data-desc="Structured Memoranda of Understanding &amp; Letters of Intent defining exclusivity, confidentiality &amp; commercial term sheets." data-scope="Binding vs non-binding clauses, exclusivity window, break fees, NDA survival.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-emerald-100 text-emerald-800 uppercase tracking-widest mb-2">PRE-CONTRACTUAL</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">MOU / Letter of Intent (LOI)</h4><p class="text-sm text-slate-500">Commercial term sheets, exclusivity obligations &amp; confidentiality before final closing.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-emerald-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 15. Collaboration Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-emerald-300 hover:shadow-md transition-all" data-category="corporate" data-title="Collaboration Agreement" data-category-label="Corporate & M&A" data-tags="collaboration strategic alliance revenue split" data-desc="Multi-party commercial, institutional, or development collaboration charters defining shared IP, roles &amp; revenue splits." data-scope="Joint steering governance, background vs foreground IP, exit &amp; termination.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-emerald-100 text-emerald-800 uppercase tracking-widest mb-2">PARTNERSHIP</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Collaboration Agreement</h4><p class="text-sm text-slate-500">Strategic enterprise &amp; realty collaborations specifying role matrix &amp; revenue splits.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-emerald-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 16. Loan Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-emerald-300 hover:shadow-md transition-all" data-category="corporate" data-title="Loan Agreement" data-category-label="Corporate & M&A" data-tags="loan facility intercorporate debt repayment" data-desc="Inter-corporate &amp; private credit facility agreements detailing interest, security covenants, events of default &amp; Sec 186 compliance." data-scope="Amortization schedule, financial covenants, cross-default &amp; acceleration remedies.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-emerald-100 text-emerald-800 uppercase tracking-widest mb-2">FINANCING</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Loan Agreement</h4><p class="text-sm text-slate-500">Structured corporate &amp; ICD lending agreements with repayment schedules &amp; default remedies.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-emerald-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 17. Power of Attorney -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-emerald-300 hover:shadow-md transition-all" data-category="corporate" data-title="Power of Attorney (GPA / SPA)" data-category-label="Corporate & M&A" data-tags="poa gpa spa power attorney representation" data-desc="General and Special Powers of Attorney for property execution, litigation representation, banking &amp; corporate acts." data-scope="Clear scope enumeration, revocation limits, notarization/consularization &amp; stamp compliance.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-emerald-100 text-emerald-800 uppercase tracking-widest mb-2">AUTHORIZATION</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Power of Attorney (GPA / SPA)</h4><p class="text-sm text-slate-500">Registered General &amp; Special Powers of Attorney for corporate, NRI &amp; property acts.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-emerald-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 18. Will -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-emerald-300 hover:shadow-md transition-all" data-category="corporate" data-title="Will & Succession Instrument" data-category-label="Corporate & M&A" data-tags="will succession probate estate inheritance" data-desc="Comprehensive registered Wills drafted under Indian Succession Act detailing assets, executors &amp; litigation-proof attestation." data-scope="Testator capacity certification, executor powers, residue distribution &amp; witness attestation.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-emerald-100 text-emerald-800 uppercase tracking-widest mb-2">SUCCESSION</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Will &amp; Succession Deed</h4><p class="text-sm text-slate-500">Litigation-proof testamentary instruments for orderly estate &amp; promoter succession.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-emerald-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 19. Undertakings -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-emerald-300 hover:shadow-md transition-all" data-category="corporate" data-title="Undertakings & Indemnity Declarations" data-category-label="Corporate & M&A" data-tags="undertaking affidavit declaration indemnity" data-desc="Formal statutory &amp; transactional undertakings, promoter guarantees, declarations &amp; indemnity affidavits for courts/authorities." data-scope="Enforceable covenant phrasing, personal/corporate guarantee backing &amp; notary formatting.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-emerald-100 text-emerald-800 uppercase tracking-widest mb-2">COMPLIANCE</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Undertakings &amp; Declarations</h4><p class="text-sm text-slate-500">Enforceable statutory, judicial, and regulatory undertakings &amp; indemnity bonds.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-emerald-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 20. Master Franchise Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-amber-300 hover:shadow-md transition-all" data-category="commercial" data-title="Master Franchise Agreement" data-category-label="Commercial & Ops" data-tags="master franchise territorial sub-franchise" data-desc="Regional or national master franchise grants defining minimum unit rollout schedules, sub-franchising &amp; royalty splits." data-scope="Territory protection, development minimums, brand SOP enforcement &amp; step-in termination.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-amber-100 text-amber-800 uppercase tracking-widest mb-2">FRANCHISING</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Master Franchise Agreement</h4><p class="text-sm text-slate-500">Regional master franchise charters with unit rollout schedules &amp; sub-franchising rules.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-amber-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 21. Franchise Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-amber-300 hover:shadow-md transition-all" data-category="commercial" data-title="Franchise Agreement" data-category-label="Commercial & Ops" data-tags="franchise unit school brand fee royalty" data-desc="Single-unit retail, F&amp;B, or school franchise agreements defining upfront fees, brand standards, audits &amp; non-compete." data-scope="Franchise fee schedule, trademark usage limits, quality audits &amp; post-term non-compete.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-amber-100 text-amber-800 uppercase tracking-widest mb-2">FRANCHISING</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Franchise Agreement</h4><p class="text-sm text-slate-500">Unit-level brand licensing for education institutions, QSR, retail &amp; hospitality outlets.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-amber-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 22. Hotel Management Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-amber-300 hover:shadow-md transition-all" data-category="commercial" data-title="Hotel Management Agreement" data-category-label="Commercial & Ops" data-tags="hotel management hospitality operator fee" data-desc="Owner-operator contracts with hospitality chains covering GOP incentive fees, brand standards &amp; FF&amp;E reserve." data-scope="Base &amp; incentive fee waterfalls, owner approval rights, performance termination test.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-amber-100 text-amber-800 uppercase tracking-widest mb-2">HOSPITALITY</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Hotel Management Agreement</h4><p class="text-sm text-slate-500">Operator fee waterfalls, performance hurdles, FF&amp;E reserves &amp; owner protections.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-amber-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 23. Service Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-amber-300 hover:shadow-md transition-all" data-category="commercial" data-title="Service Agreement (MSA / SOW)" data-category-label="Commercial & Ops" data-tags="service agreement msa sow deliverables sla" data-desc="Master Service Agreements and Statements of Work establishing SLAs, acceptance testing, invoicing &amp; liability caps." data-scope="Deliverable milestones, IP ownership, confidentiality &amp; limitation of liability.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-amber-100 text-amber-800 uppercase tracking-widest mb-2">COMMERCIAL</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Service Agreement</h4><p class="text-sm text-slate-500">Enterprise MSAs and service mandates governing deliverables, SLAs &amp; payment milestones.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-amber-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 24. Technical Service Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-amber-300 hover:shadow-md transition-all" data-category="commercial" data-title="Technical Service Agreement" data-category-label="Commercial & Ops" data-tags="technical service engineering know how consulting" data-desc="Cross-border &amp; domestic technical know-how, engineering supervision, commissioning &amp; consulting contracts." data-scope="FEMA/withholding tax alignment, performance guarantees, know-how confidentiality.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-amber-100 text-amber-800 uppercase tracking-widest mb-2">ENGINEERING OPS</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Technical Service Agreement</h4><p class="text-sm text-slate-500">Specialized technical assistance, commissioning &amp; cross-border know-how transfer contracts.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-amber-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 25. Vendors Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-amber-300 hover:shadow-md transition-all" data-category="commercial" data-title="Vendors Agreement" data-category-label="Commercial & Ops" data-tags="vendor supplier procurement supply chain" data-desc="Procurement &amp; supplier onboarding agreements defining quality specs, delivery penalties, GST compliance &amp; anti-bribery." data-scope="SLA penalties, MSME credit timeline compliance, defect replacement &amp; indemnification.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-amber-100 text-amber-800 uppercase tracking-widest mb-2">PROCUREMENT</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Vendors Agreement</h4><p class="text-sm text-slate-500">Vendor supply frameworks covering QA warranties, delivery penalties &amp; GST safeguards.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-amber-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 26. O&M Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-amber-300 hover:shadow-md transition-all" data-category="commercial" data-title="Operation & Maintenance (O&M) Agreement" data-category-label="Commercial & Ops" data-tags="operation maintenance o&m plant facility" data-desc="Comprehensive facility, plant, and utility Operation &amp; Maintenance agreements with KPIs, uptime SLAs &amp; spares." data-scope="Scheduled maintenance logs, plant availability guarantees, statutory safety compliance.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-amber-100 text-amber-800 uppercase tracking-widest mb-2">FACILITY OPS</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Operation &amp; Maintenance (O&amp;M)</h4><p class="text-sm text-slate-500">Facility, utility, and industrial O&amp;M scopes with uptime guarantees &amp; compliance SLAs.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-amber-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 27. Maintenance Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-amber-300 hover:shadow-md transition-all" data-category="commercial" data-title="Maintenance Agreement" data-category-label="Commercial & Ops" data-tags="maintenance cam facility society estate" data-desc="Common Area Maintenance (CAM) &amp; asset maintenance contracts for commercial towers, malls &amp; residential societies." data-scope="CAM billing transparency, preventative upkeep schedule &amp; RWA handover alignment.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-amber-100 text-amber-800 uppercase tracking-widest mb-2">ESTATE MGMT</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Maintenance Agreement (CAM)</h4><p class="text-sm text-slate-500">Common Area &amp; complex maintenance contracts for towers, malls &amp; housing societies.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-amber-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 28. AMC -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-amber-300 hover:shadow-md transition-all" data-category="commercial" data-title="Annual Maintenance Contract (AMC)" data-category-label="Commercial & Ops" data-tags="amc annual maintenance hardware software hvac" data-desc="Comprehensive &amp; non-comprehensive Annual Maintenance Contracts for industrial machinery, IT hardware &amp; elevators." data-scope="Response SLA window, parts coverage exclusions, renewal escalations &amp; penalty credits.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-amber-100 text-amber-800 uppercase tracking-widest mb-2">ASSET SUPPORT</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Annual Maintenance Contract (AMC)</h4><p class="text-sm text-slate-500">Annual preventative &amp; breakdown service SLAs for critical industrial &amp; IT equipment.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-amber-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 29. Equipment Lease Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-amber-300 hover:shadow-md transition-all" data-category="commercial" data-title="Equipment Lease Agreement" data-category-label="Commercial & Ops" data-tags="equipment lease machinery medical plant rental" data-desc="Operating and finance lease agreements for heavy construction equipment, hospital imaging devices &amp; plant assets." data-scope="Risk of loss, insurance mandates, buy-out option at expiry &amp; repossession rights.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-amber-100 text-amber-800 uppercase tracking-widest mb-2">ASSET LEASING</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Equipment Lease Agreement</h4><p class="text-sm text-slate-500">Plant, machinery, and medical equipment leasing with insurance &amp; ownership terms.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-amber-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 30. BOT Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-rose-300 hover:shadow-md transition-all" data-category="infra" data-title="Built Operate and Transfer (BOT) Agreement" data-category-label="Infra & Healthcare" data-tags="bot build operate transfer ppp infrastructure" data-desc="Infrastructure PPP agreements governing design-build finance, concession period operation, toll/tariff &amp; asset transfer." data-scope="Concession tenure, independent engineer sign-offs, termination payment &amp; handover condition.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-rose-100 text-rose-800 uppercase tracking-widest mb-2">INFRASTRUCTURE</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Built Operate &amp; Transfer (BOT)</h4><p class="text-sm text-slate-500">Turnkey PPP concession contracts covering build phase, revenue operation &amp; transfer.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-rose-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 31. Concession Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-rose-300 hover:shadow-md transition-all" data-category="infra" data-title="Concession Agreement" data-category-label="Infra & Healthcare" data-tags="concession ppp govt authority tariff step in" data-desc="Authority-concessionaire contracts for roads, airports, healthcare, utilities &amp; urban infrastructure projects." data-scope="Change in law relief, force majeure, substitution rights &amp; dispute board arbitration.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-rose-100 text-rose-800 uppercase tracking-widest mb-2">CONCESSION</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Concession Agreement</h4><p class="text-sm text-slate-500">PPP concession frameworks with change-in-law clauses &amp; lender substitution rights.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-rose-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 32. PPA -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-rose-300 hover:shadow-md transition-all" data-category="infra" data-title="Power Purchase Agreement (PPA)" data-category-label="Infra & Healthcare" data-tags="ppa solar wind energy tariff grid" data-desc="Long-term renewable &amp; captive power off-take agreements detailing tariffs, deemed generation &amp; payment security." data-scope="CERC/SERC compliance, grid curtailment compensation, escrow/LC security, term tenure.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-rose-100 text-rose-800 uppercase tracking-widest mb-2">ENERGY &amp; POWER</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Power Purchase Agreement (PPA)</h4><p class="text-sm text-slate-500">Utility &amp; open-access power supply agreements with tariff &amp; grid curtailment clauses.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-rose-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 33. Transmission Service Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-rose-300 hover:shadow-md transition-all" data-category="infra" data-title="Transmission Service Agreement (TSA)" data-category-label="Infra & Healthcare" data-tags="tsa transmission power grid availability" data-desc="Grid transmission contracts defining system availability benchmarks, transmission charges, outages &amp; grid code compliance." data-scope="System availability computation, PoC billing mechanics &amp; grid force majeure.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-rose-100 text-rose-800 uppercase tracking-widest mb-2">POWER GRID</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Transmission Service Agreement (TSA)</h4><p class="text-sm text-slate-500">Power transmission grid agreements governing availability targets &amp; wheeling norms.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-rose-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 34. Hospital O&M -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-rose-300 hover:shadow-md transition-all" data-category="infra" data-title="Hospital Operations & Management Agreement" data-category-label="Infra & Healthcare" data-tags="hospital o&m healthcare medical operator" data-desc="Hospital owner-operator agreements covering clinical staffing, NABH norms, bio-medical waste &amp; revenue splits." data-scope="Clinical liability segregation, medical equipment capex, NABH &amp; drug licensing.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-rose-100 text-rose-800 uppercase tracking-widest mb-2">HEALTHCARE</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Hospital Operations &amp; Management</h4><p class="text-sm text-slate-500">Clinical management contracts detailing revenue splits, NABH compliance &amp; indemnities.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-rose-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 35. Healthcare Concession -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-rose-300 hover:shadow-md transition-all" data-category="infra" data-title="Health Care Concession Agreement" data-category-label="Infra & Healthcare" data-tags="healthcare concession ppp diagnostic hospital" data-desc="PPP healthcare facility concessions covering diagnostic centers, super-specialty wings &amp; subsidized patient quotas." data-scope="Free-bed obligations, tariff schedules, clinical audit KPIs &amp; authority support.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-rose-100 text-rose-800 uppercase tracking-widest mb-2">HEALTHCARE PPP</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Health Care Concession Agreement</h4><p class="text-sm text-slate-500">Public-private medical infrastructure concessions defining patient KPIs &amp; tariffs.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-rose-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 36. Construction / JCT Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-rose-300 hover:shadow-md transition-all" data-category="infra" data-title="Construction & JCT Agreement" data-category-label="Infra & Healthcare" data-tags="construction jct epc contractor milestone" data-desc="Civil EPC &amp; JCT construction contracts detailing BOQ variations, retention money, defects liability &amp; delay LDs." data-scope="RA bill certification, variation valuation, performance bank guarantees &amp; arbitration.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-rose-100 text-rose-800 uppercase tracking-widest mb-2">CONSTRUCTION</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Construction &amp; JCT Agreement</h4><p class="text-sm text-slate-500">Turnkey building &amp; EPC contracts specifying BOQ, retention monies &amp; defect periods.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-rose-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 37. Project, Transactional & Tender Documents -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-rose-300 hover:shadow-md transition-all" data-category="infra" data-title="Project, Transactional & Tender Documents" data-category-label="Infra & Healthcare" data-tags="tender rfp bid project transactional document" data-desc="Bid &amp; tender vetting (RFP/RFQ), consortium bid agreements, bank guarantee templates &amp; project closeout packs." data-scope="Eligibility compliance review, deviation schedules, consortium risk-sharing &amp; EMD terms.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-rose-100 text-rose-800 uppercase tracking-widest mb-2">TENDERS &amp; BIDS</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Project, Transactional &amp; Tender Docs</h4><p class="text-sm text-slate-500">Public &amp; private RFP vetting, consortium bid JVs &amp; transactional closing sets.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-rose-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 38. Software Purchase Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-indigo-300 hover:shadow-md transition-all" data-category="ipr" data-title="Software Purchase & License Agreement" data-category-label="Tech, IPR & Publishing" data-tags="software purchase license saas enterprise source code" data-desc="Enterprise software acquisition, custom development, SaaS subscription, SLA &amp; DPDPA data processing contracts." data-scope="Source code escrow, IP indemnification, uptime SLAs &amp; DPDPA data addendum.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-indigo-100 text-indigo-800 uppercase tracking-widest mb-2">TECHNOLOGY</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Software Purchase &amp; License</h4><p class="text-sm text-slate-500">SaaS, custom enterprise software &amp; source-code acquisition agreements with DPDP clauses.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-indigo-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 39. License Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-indigo-300 hover:shadow-md transition-all" data-category="ipr" data-title="Brand & Technology License Agreement" data-category-label="Tech, IPR & Publishing" data-tags="license brand patent royalty exclusivity" data-desc="Exclusive and non-exclusive trademark, patent, and proprietary technology licensing agreements across India &amp; abroad." data-scope="Royalty calculation base, minimum guarantees, quality supervision &amp; sub-licensing.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-indigo-100 text-indigo-800 uppercase tracking-widest mb-2">IP LICENSING</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">License Agreement</h4><p class="text-sm text-slate-500">Exclusive/non-exclusive IP, trademark &amp; technology monetization licenses.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-indigo-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 40. Book Publishing Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-indigo-300 hover:shadow-md transition-all" data-category="ipr" data-title="Book Publishing Agreement" data-category-label="Tech, IPR & Publishing" data-tags="book publishing print digital royalty" data-desc="Publisher-author &amp; co-publishing contracts covering print/ebook/audiobook rights, royalty tiers &amp; reversion." data-scope="Advance against royalties, translation/subsidiary rights &amp; out-of-print reversion.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-indigo-100 text-indigo-800 uppercase tracking-widest mb-2">PUBLISHING</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Book Publishing Agreement</h4><p class="text-sm text-slate-500">Print &amp; digital publishing contracts with royalty accounting &amp; territory licensing.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-indigo-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 41. Authors Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-indigo-300 hover:shadow-md transition-all" data-category="ipr" data-title="Authors Agreement" data-category-label="Tech, IPR & Publishing" data-tags="authors writer moral rights copyright manuscript" data-desc="Author-centric protection agreements safeguarding manuscript ownership, moral rights, credit &amp; fair audit rights." data-scope="Sec 57 moral rights shield, royalty audit frequency &amp; derivative works approval.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-indigo-100 text-indigo-800 uppercase tracking-widest mb-2">AUTHOR RIGHTS</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">Authors Agreement</h4><p class="text-sm text-slate-500">Protecting authors' manuscript ownership, moral rights &amp; subsidiary media shares.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-indigo-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+                <!-- 42. IPR Transfer Agreement -->
+                <div class="p-6 bg-white border border-slate-200 rounded-xl contract-card flex flex-col justify-between hover:border-indigo-300 hover:shadow-md transition-all" data-category="ipr" data-title="IPR Transfer Agreement" data-category-label="Tech, IPR & Publishing" data-tags="ipr transfer assignment trademark patent copyright" data-desc="Absolute assignment deeds transferring ownership of trademarks, copyrights, patents, designs &amp; trade secrets worldwide." data-scope="Perpetual global assignment, Section 19 Copyright Act terms &amp; TM-P recordal support.">
+                    <div><span class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-indigo-100 text-indigo-800 uppercase tracking-widest mb-2">IP ASSIGNMENT</span><h4 class="font-serif font-bold text-slate-900 text-base mb-1">IPR Transfer Agreement</h4><p class="text-sm text-slate-500">Permanent transfer of trademarks, copyrights &amp; patents with Registry recordal support.</p></div>
+                    <button type="button" class="mt-4 text-sm font-bold text-indigo-700 text-left flex items-center gap-1 hover:underline" data-modal-contract><span>Inspect Draft Scope &rarr;</span></button>
+                </div>
+
+            </div>
+
+            <!-- Empty Search State -->
+            <div id="contractsEmptyState" class="hidden text-center py-12 bg-white rounded-xl border border-slate-200 mt-6">
+                <p class="text-[15px] font-semibold text-slate-700 mb-3">No document matched your filter or search query.</p>
+                <button type="button" id="resetContractsBtn" class="px-4 py-2 rounded-lg bg-blue-700 text-white text-sm font-bold hover:bg-blue-800 transition-colors">Show All 42 Documents</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Document Scope Modal -->
+    <div id="contractModal" class="modal-overlay" role="dialog" aria-modal="true">
+        <div class="modal-container p-8">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-200">
+                <div>
+                    <span id="modalCategory" class="text-sm font-bold uppercase tracking-wider text-blue-700 block mb-1">Agreement Specification</span>
+                    <h3 id="modalTitle" class="text-xl font-serif font-bold text-slate-900">Agreement Title</h3>
+                </div>
+                <button type="button" id="closeModalBtn" class="p-2 text-slate-400 hover:text-slate-700 rounded-lg hover:bg-slate-100 transition-colors" aria-label="Close"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg></button>
+            </div>
+            <div class="py-6 space-y-4 text-sm sm:text-base text-slate-600">
+                <div>
+                    <h4 class="font-bold text-slate-900 mb-1">Document Purpose &amp; Structure:</h4>
+                    <p id="modalDesc" class="leading-relaxed">Description goes here.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-slate-900 mb-1">Key Legal &amp; Enforceability Checkpoints:</h4>
+                    <div id="modalScope" class="p-3 bg-blue-50 border border-blue-200 rounded-lg font-mono text-sm text-slate-700">Checkpoints go here.</div>
+                </div>
+            </div>
+            <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <span class="text-sm text-slate-500">Contact: +91-9354052787</span>
+                <a id="modalWhatsappBtn" href="#" target="_blank" class="editorial-link text-sm font-bold text-blue-700"><span>Inquire on WhatsApp &rarr;</span></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pre-Footer & Unified Footer -->
+    <section class="pt-12 pb-12 bg-white/88 backdrop-blur-[2px]">
+        <div class="w-full px-5 sm:px-8 lg:px-12 xl:px-16">
+            <div class="h-1 rounded-full bg-gradient-to-r from-blue-600 via-indigo-500 to-rose-600 mb-12"></div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 text-sm text-slate-600 pb-12">
+                <div>
+                    <h4 class="font-bold text-slate-900 uppercase tracking-wider mb-2">Registered Office</h4>
+                    <p class="leading-relaxed">ICH DIEN SOLUTIONS PRIVATE LIMITED<br>Office -301, 3rd Floor, Amber Tower Commercial Complex,<br>Azadpur, Delhi-110033</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-slate-900 uppercase tracking-wider mb-2">Phone</h4>
+                    <p><a href="tel:+919354052787" class="text-blue-700 font-bold hover:underline">+91-9354052787</a></p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-slate-900 uppercase tracking-wider mb-2">Practice Areas</h4>
+                    <ul class="space-y-1">
+                        <li><a href="legal-services.html" class="hover:text-blue-700">Legal Services</a></li>
+                        <li><a href="corporate-affairs.html" class="hover:text-emerald-700">Corporate Affairs</a></li>
+                        <li><a href="real-estate.html" class="hover:text-amber-700">Real Estate &amp; RERA</a></li>
+                        <li><a href="education.html" class="hover:text-indigo-700">Education</a> &amp; <a href="finance.html" class="hover:text-sky-700">Finance</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-slate-900 uppercase tracking-wider mb-2">Business Queries</h4>
+                    <p><a href="mailto:ichdiensolutionsindia@gmail.com" class="text-blue-700 hover:underline break-all">ichdiensolutionsindia@gmail.com</a></p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-slate-900 uppercase tracking-wider mb-2">WhatsApp Dossier</h4>
+                    <p><a href="https://wa.me/919354052787" target="_blank" class="text-emerald-700 font-bold hover:underline">Connect on WhatsApp &rarr;</a></p>
+                </div>
+            </div>
+            <div class="border-t border-slate-200 pt-8 flex flex-col sm:flex-row items-center justify-between text-sm text-slate-500 gap-4">
+                <div class="flex flex-wrap items-center gap-2.5"><img src="assets/images/ichdien-logo.png" alt="ICHDIEN SOLUTIONS Seal" class="w-12 h-12 object-contain flex-shrink-0"><span>ICH DIEN SOLUTIONS PRIVATE LIMITED &bull; Copyright &copy; <span id="currentYear"></span> All rights reserved.</span></div>
+                <div class="flex items-center space-x-4">
+                    <a href="about.html" class="hover:text-rose-700 font-semibold transition-colors">About Us</a>
+                    <a href="https://wa.me/919354052787" target="_blank" class="hover:text-emerald-700 transition-colors">WhatsApp</a>
+                    <a href="mailto:ichdiensolutionsindia@gmail.com" class="hover:text-blue-700 transition-colors">Email</a>
+                    <a href="tel:+919354052787" class="hover:text-amber-600 transition-colors">Phone</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/919354052787?text=Hello%20ICH%20DIEN%20SOLUTIONS,%20I%20need%20Legal/Litigation%20assistance." target="_blank" class="floating-contact-pill" aria-label="Quick Connect via WhatsApp">
+        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span class="text-[9px] font-bold tracking-widest uppercase [writing-mode:vertical-rl] rotate-180">WhatsApp</span>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

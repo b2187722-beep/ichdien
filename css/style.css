@@ -1,0 +1,1054 @@
+/* ==========================================================================
+   ICH DIEN SOLUTIONS PRIVATE LIMITED - VIBRANT EDITORIAL CONSULTING STYLESHEET
+   Clean Light Editorial Framework Infused with Rich Jewel Brand Colors:
+   Royal Sapphire Blue, Emerald Green, Amber Gold, Indigo Purple,
+   Ocean Azure Cyan & Imperial Wine/Rose.
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --bg-white: #fdfcf9;
+    --bg-light: #faf8f4;
+    --bg-subtle: #f4f1ea;
+
+    --text-main: #0f172a;
+    --text-body: #334155;
+    --text-muted: #64748b;
+    --text-light: #94a3b8;
+
+    /* Advocate & Legal Chambers Brand Colors (Judicial Violet, Bar Crimson & Brass Gold) */
+    --color-sapphire: #4c1d95;
+    --color-sapphire-light: #6d28d9;
+    --color-sapphire-bg: #f5f3ff;
+
+    --color-wine: #881337;
+    --color-wine-light: #9f1239;
+    --color-wine-bg: #fff1f2;
+
+    --color-emerald: #047857;
+    --color-emerald-light: #10b981;
+    --color-emerald-bg: #ecfdf5;
+
+    --color-gold: #b45309;
+    --color-gold-light: #d97706;
+    --color-gold-bg: #fffbeb;
+
+    --color-indigo: #4338ca;
+    --color-indigo-light: #6366f1;
+    --color-indigo-bg: #eef2ff;
+
+    --color-cyan: #0369a1;
+    --color-cyan-light: #0ea5e9;
+    --color-cyan-bg: #f0f9ff;
+
+    --page-accent: var(--color-sapphire);
+    --page-accent-end: var(--color-wine);
+
+    --border-line: #e5e0d8;
+    --border-colored: #d6cfc2;
+
+    --font-serif: 'Playfair Display', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Page Theme Accent Overrides */
+body[data-theme="legal"]     { --page-accent: #4c1d95; --page-accent-end: #881337; }
+body[data-theme="corporate"] { --page-accent: #047857; --page-accent-end: #4c1d95; }
+body[data-theme="realestate"]{ --page-accent: #b45309; --page-accent-end: #881337; }
+body[data-theme="ipr"]       { --page-accent: #6d28d9; --page-accent-end: #4c1d95; }
+body[data-theme="education"] { --page-accent: #4338ca; --page-accent-end: #6d28d9; }
+body[data-theme="finance"]   { --page-accent: #0369a1; --page-accent-end: #047857; }
+body[data-theme="about"]     { --page-accent: #881337; --page-accent-end: #4c1d95; }
+body[data-theme="contact"]   { --page-accent: #4c1d95; --page-accent-end: #b45309; }
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--bg-white);
+    color: var(--text-main);
+}
+
+body {
+    overflow-x: hidden;
+    min-height: 100vh;
+    line-height: 1.65;
+    background-color: var(--bg-white);
+    color: var(--text-body);
+}
+
+.font-serif { font-family: var(--font-serif); }
+.font-sans  { font-family: var(--font-sans); }
+
+/* ─── Top Legal Chambers & Brass Bar Ribbon ─── */
+.spectrum-ribbon {
+    height: 4px;
+    width: 100%;
+    background: linear-gradient(90deg, #4c1d95 0%, #881337 35%, #b45309 68%, #4c1d95 100%);
+}
+
+/* ─── Architectural Legal Utility Strip ─── */
+.top-utility-bar {
+    border-bottom: 1px solid #e2e8f0;
+    background: linear-gradient(90deg, #f8fafc 0%, #ffffff 48%, #f8fafc 100%);
+    font-size: 0.84rem;
+    color: var(--text-body);
+}
+
+.top-utility-link {
+    color: #475569;
+    transition: color 0.2s ease;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.top-utility-link:hover {
+    color: var(--page-accent);
+}
+
+/* ─── Enhanced Sticky Header & Mega-Menu ─── */
+.vector-header {
+    background: rgba(253, 252, 249, 0.95);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(180, 83, 9, 0.18);
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    transition: box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.vector-header.scrolled {
+    background: rgba(255, 255, 255, 0.98);
+    box-shadow: 0 12px 32px -8px rgba(15, 23, 42, 0.12);
+}
+
+.scroll-progress-bar {
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    height: 2.5px;
+    width: 0%;
+    background: linear-gradient(90deg, var(--page-accent), var(--page-accent-end), #f59e0b);
+    transition: width 0.08s linear;
+    pointer-events: none;
+}
+
+.nav-item {
+    position: relative;
+    font-size: 0.94rem;
+    font-weight: 600;
+    color: #1e293b;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.55rem 0.85rem;
+    border-radius: 0.55rem;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.nav-item::after {
+    content: "";
+    position: absolute;
+    left: 0.85rem;
+    right: 0.85rem;
+    bottom: 0.2rem;
+    height: 2px;
+    border-radius: 9999px;
+    background: linear-gradient(90deg, var(--page-accent), var(--page-accent-end));
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.22s ease;
+}
+
+.nav-item:hover {
+    color: var(--page-accent);
+    background-color: rgba(241, 245, 249, 0.85);
+}
+
+.nav-item:hover::after,
+.nav-item.active::after {
+    transform: scaleX(1);
+}
+
+.nav-item.active {
+    color: var(--page-accent);
+    background-color: transparent;
+}
+
+.header-search-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.9rem;
+    border-radius: 0.65rem;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    color: #334155;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.header-search-btn:hover {
+    border-color: var(--page-accent);
+    color: var(--page-accent);
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+}
+
+.header-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.65rem 1.25rem;
+    border-radius: 0.65rem;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #ffffff;
+    background: linear-gradient(135deg, var(--page-accent) 0%, var(--page-accent-end) 100%);
+    box-shadow: 0 6px 18px -4px rgba(76, 29, 149, 0.36);
+    border: 1px solid rgba(251, 191, 36, 0.35);
+    transition: all 0.22s ease;
+    cursor: pointer;
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.header-cta-btn:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.06);
+    box-shadow: 0 10px 24px -4px rgba(136, 19, 55, 0.42);
+}
+
+/* Mega Menu Dropdown (Compact Executive 2x3 Layout) */
+.mega-menu-panel {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: -1rem;
+    width: min(820px, 94vw);
+    background: rgba(255, 255, 255, 0.99);
+    backdrop-filter: blur(14px);
+    border: 1px solid #e2e8f0;
+    border-top: 3px solid var(--page-accent);
+    border-radius: 1rem;
+    box-shadow: 0 24px 50px -12px rgba(15, 23, 42, 0.18);
+    opacity: 0;
+    transform: translateY(6px);
+    pointer-events: none;
+    transition: opacity 0.18s ease 0.08s, transform 0.18s ease 0.08s;
+    z-index: 80;
+    overflow: hidden;
+}
+
+.group:hover .mega-menu-panel,
+.group:focus-within .mega-menu-panel {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.dropdown-panel {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    width: 300px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.9rem;
+    box-shadow: 0 22px 45px -12px rgba(15, 23, 42, 0.2);
+    opacity: 0;
+    transform: translateY(8px);
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    z-index: 80;
+    overflow: hidden;
+}
+
+.group:hover .dropdown-panel,
+.group:focus-within .dropdown-panel {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* ─── Editorial Arrow Links ─── */
+.editorial-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--page-accent);
+    text-decoration: none;
+    position: relative;
+    padding-bottom: 2px;
+    border-bottom: 2px solid var(--page-accent);
+    transition: all 0.2s ease;
+}
+
+.editorial-link:hover {
+    color: var(--color-wine-light);
+    border-bottom-color: var(--color-wine-light);
+    gap: 0.75rem;
+}
+
+.editorial-link-white {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    padding-bottom: 2px;
+    border-bottom: 2px solid #facc15;
+    transition: all 0.2s ease;
+}
+
+.editorial-link-white:hover {
+    color: #fde047;
+    border-bottom-color: #ffffff;
+    gap: 0.75rem;
+}
+
+/* ─── Luminous Legal Parchment & Advocate Chambers Hero Themes ─── */
+.hero-light-legal      { background: linear-gradient(135deg, #fdfbf7 0%, #f5f3ff 54%, #fffbeb 100%); }
+.hero-light-corporate  { background: linear-gradient(135deg, #fdfbf7 0%, #ecfdf5 55%, #f5f3ff 100%); }
+.hero-light-realestate { background: linear-gradient(135deg, #fffbeb 0%, #fdfbf7 55%, #fef3c7 100%); }
+.hero-light-ipr        { background: linear-gradient(135deg, #f5f3ff 0%, #fdfbf7 55%, #ede9fe 100%); }
+.hero-light-education  { background: linear-gradient(135deg, #f5f3ff 0%, #fdfbf7 55%, #fffbeb 100%); }
+.hero-light-finance    { background: linear-gradient(135deg, #f0f9ff 0%, #fdfbf7 55%, #ecfdf5 100%); }
+.hero-light-about      { background: linear-gradient(135deg, #fff1f2 0%, #fdfbf7 55%, #f5f3ff 100%); }
+.hero-light-contact    { background: linear-gradient(135deg, #f5f3ff 0%, #fdfbf7 55%, #fffbeb 100%); }
+
+.hero-photo-frame {
+    position: relative;
+    border-radius: 1.35rem;
+    overflow: hidden;
+    border: 5px solid #ffffff;
+    box-shadow: 0 28px 65px -16px rgba(76, 29, 149, 0.22), 0 0 0 2px rgba(180, 83, 9, 0.24);
+    background: #ffffff;
+}
+
+/* ─── Hero Slideshow Transitions ─── */
+.hero-slide-content {
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+.hero-slide-content.is-switching {
+    opacity: 0;
+    transform: translateY(6px);
+}
+
+/* ─── Interactive Need Selector Tabs ─── */
+.need-pill-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.72rem 1.25rem;
+    border-radius: 9999px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    border: 1.5px solid #e2e8f0;
+    background: #ffffff;
+    color: #1e293b;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.need-pill-btn:hover {
+    border-color: #94a3b8;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+}
+
+.need-pill-btn.active {
+    background: linear-gradient(135deg, var(--pill-color, #1d4ed8), var(--pill-color-end, #4f46e5));
+    color: #ffffff;
+    border-color: transparent;
+    box-shadow: 0 8px 20px -4px rgba(29, 78, 216, 0.35);
+}
+
+/* ─── Vibrant Strength Stats Cards ─── */
+.strength-card {
+    padding: 2.5rem 1.75rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+    transition: all 0.25s ease;
+    border-radius: 0.75rem;
+}
+
+.strength-card:hover {
+    background-color: #f8fafc;
+    transform: translateY(-2px);
+}
+
+.strength-icon-box {
+    width: 3.75rem;
+    height: 3.75rem;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.strength-card:hover .strength-icon-box {
+    transform: scale(1.1);
+}
+
+.icon-sapphire {
+    background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+    color: var(--color-sapphire);
+    border: 1px solid #bfdbfe;
+    box-shadow: 0 4px 12px rgba(29, 78, 216, 0.12);
+}
+
+.icon-emerald {
+    background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+    color: var(--color-emerald);
+    border: 1px solid #a7f3d0;
+    box-shadow: 0 4px 12px rgba(5, 150, 105, 0.12);
+}
+
+.icon-gold {
+    background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+    color: var(--color-gold);
+    border: 1px solid #fde68a;
+    box-shadow: 0 4px 12px rgba(217, 119, 6, 0.12);
+}
+
+.icon-wine {
+    background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%);
+    color: var(--color-wine);
+    border: 1px solid #fbcfe8;
+    box-shadow: 0 4px 12px rgba(131, 24, 67, 0.12);
+}
+
+.icon-purple {
+    background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%);
+    color: var(--color-indigo);
+    border: 1px solid #ddd6fe;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.12);
+}
+
+.icon-cyan {
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+    color: var(--color-cyan);
+    border: 1px solid #bae6fd;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.12);
+}
+
+.strength-number {
+    font-size: 2.75rem;
+    line-height: 1;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+}
+
+.strength-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    margin-top: 0.5rem;
+}
+
+/* ─── Overlapping Big Idea Card ─── */
+.big-idea-card {
+    background: #ffffff;
+    padding: 2.5rem;
+    max-width: 540px;
+    box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.25);
+    border: 1px solid var(--border-line);
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+/* ─── Insights Vertical Tabs ─── */
+.insights-tab-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    text-align: left;
+    padding: 1.2rem 1.35rem;
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: #334155;
+    border-bottom: 1px solid var(--border-line);
+    border-left: 4px solid transparent;
+    background: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border-radius: 0.25rem 0 0 0.25rem;
+}
+
+.insights-tab-btn:hover {
+    color: var(--color-sapphire);
+    background-color: #f8fafc;
+}
+
+.insights-tab-btn.active {
+    font-weight: 700;
+    color: var(--color-sapphire);
+    border-left-color: var(--color-sapphire);
+    background: linear-gradient(90deg, #eff6ff 0%, #ffffff 100%);
+}
+
+/* ─── Module & Practice Cards ─── */
+.module-pill-card {
+    background: #ffffff;
+    border: 1px solid var(--border-line);
+    padding: 1.75rem;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.module-pill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 35px -8px rgba(15, 23, 42, 0.12);
+}
+
+.card-top-blue    { border-top: 4px solid var(--color-sapphire); }
+.card-top-emerald { border-top: 4px solid var(--color-emerald); }
+.card-top-amber   { border-top: 4px solid var(--color-gold); }
+.card-top-indigo  { border-top: 4px solid var(--color-indigo); }
+.card-top-wine    { border-top: 4px solid var(--color-wine); }
+.card-top-cyan    { border-top: 4px solid var(--color-cyan); }
+
+.practice-card {
+    background: #ffffff;
+    border: 1px solid var(--border-line);
+    padding: 1.75rem;
+    border-radius: 0.75rem;
+    transition: all 0.25s ease;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.practice-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px -5px rgba(15, 23, 42, 0.1);
+}
+
+.practice-card-blue:hover    { border-color: var(--color-sapphire-light); box-shadow: 0 15px 30px -5px rgba(29, 78, 216, 0.15); }
+.practice-card-emerald:hover { border-color: var(--color-emerald-light);  box-shadow: 0 15px 30px -5px rgba(5, 150, 105, 0.15); }
+.practice-card-amber:hover   { border-color: var(--color-gold-light);     box-shadow: 0 15px 30px -5px rgba(217, 119, 6, 0.15); }
+.practice-card-purple:hover  { border-color: var(--color-indigo-light);   box-shadow: 0 15px 30px -5px rgba(79, 70, 229, 0.15); }
+.practice-card-cyan:hover    { border-color: var(--color-cyan-light);     box-shadow: 0 15px 30px -5px rgba(2, 132, 199, 0.15); }
+.practice-card-wine:hover    { border-color: var(--color-wine-light);     box-shadow: 0 15px 30px -5px rgba(131, 24, 67, 0.15); }
+
+/* Active Contract Filter Button Fallback */
+.contract-filter-btn.active {
+    background: linear-gradient(135deg, #1d4ed8, #4f46e5) !important;
+    color: #ffffff !important;
+    border-color: transparent !important;
+    box-shadow: 0 4px 12px rgba(29, 78, 216, 0.25);
+}
+
+/* Interactive Process Step Cards */
+.workflow-step-card {
+    position: relative;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    transition: all 0.25s ease;
+}
+
+.workflow-step-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px -8px rgba(15, 23, 42, 0.1);
+}
+
+/* ─── Floating Contact Pill & Scroll To Top ─── */
+.floating-contact-pill {
+    position: fixed;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+    color: #ffffff;
+    padding: 0.9rem 0.72rem;
+    border-radius: 0.75rem 0 0 0.75rem;
+    box-shadow: -4px 6px 20px rgba(37, 211, 102, 0.38);
+    z-index: 90;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.45rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    text-decoration: none;
+}
+
+.floating-contact-pill:hover {
+    transform: translateY(-50%) scale(1.06);
+    padding-right: 0.95rem;
+    box-shadow: -6px 8px 25px rgba(37, 211, 102, 0.55);
+}
+
+.scroll-top-btn {
+    position: fixed;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 9999px;
+    background: linear-gradient(135deg, var(--page-accent), var(--page-accent-end));
+    color: #ffffff;
+    border: none;
+    font-size: 1rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 24px -4px rgba(15, 23, 42, 0.35);
+    cursor: pointer;
+    z-index: 88;
+    opacity: 0;
+    transform: translateY(12px);
+    pointer-events: none;
+    transition: all 0.25s ease;
+}
+
+.scroll-top-btn.visible {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.scroll-top-btn:hover {
+    transform: translateY(-2px);
+}
+
+/* Carousel dots (Crisp High-Contrast for Light Editorial Hero) */
+.carousel-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 9999px;
+    background: #cbd5e1;
+    transition: all 0.25s ease;
+    cursor: pointer;
+    border: none;
+    padding: 0;
+}
+
+.carousel-dot.active {
+    background: linear-gradient(90deg, var(--page-accent), var(--page-accent-end));
+    width: 30px;
+}
+
+/* Circular slider buttons */
+.circle-nav-btn {
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 9999px;
+    border: 1px solid var(--border-line);
+    background: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-main);
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.circle-nav-btn:hover {
+    border-color: var(--color-sapphire);
+    color: var(--color-sapphire);
+    background-color: var(--color-sapphire-bg);
+    transform: scale(1.06);
+}
+
+/* ─── Modals (Contract Scope, Global Search, Quick Consult, Case Brief) ─── */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.62);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 120;
+    padding: 1rem;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.22s ease;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-container {
+    background: #ffffff;
+    max-width: 680px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 1.15rem;
+    box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.3);
+    border: 1px solid var(--border-line);
+    transform: translateY(10px) scale(0.98);
+    transition: transform 0.22s ease;
+}
+
+.modal-overlay.active .modal-container {
+    transform: translateY(0) scale(1);
+}
+
+/* Law Firm Jurisdiction Pills & Statutory Urgency Tool */
+.forum-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.5rem 1.05rem;
+    border-radius: 9999px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    color: #1e293b;
+    white-space: nowrap;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    transition: all 0.2s ease;
+}
+
+.forum-badge:hover {
+    border-color: var(--page-accent);
+    color: var(--page-accent);
+    transform: translateY(-1px);
+}
+
+.statute-pill-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    text-align: left;
+    padding: 1.05rem 1.3rem;
+    border-radius: 0.85rem;
+    border: 1.5px solid #cbd5e1;
+    background: #ffffff;
+    font-size: 0.96rem;
+    font-weight: 600;
+    color: #0f172a;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.statute-pill-btn:hover {
+    border-color: #93c5fd;
+    background: #f8fafc;
+}
+
+.statute-pill-btn.active {
+    background: linear-gradient(135deg, #4c1d95 0%, #881337 100%);
+    color: #ffffff;
+    border-color: transparent;
+    box-shadow: 0 10px 24px -6px rgba(76, 29, 149, 0.38);
+}
+
+/* Process Protocol Step Cards & FAQ Accordion */
+.process-step-btn {
+    text-align: left;
+    background: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 1rem;
+    padding: 1.35rem;
+    cursor: pointer;
+    transition: all 0.22s ease;
+}
+
+.process-step-btn:hover {
+    border-color: #93c5fd;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px -6px rgba(15, 23, 42, 0.08);
+}
+
+.process-step-btn.active {
+    border-color: var(--step-color, #1d4ed8);
+    background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+    box-shadow: 0 14px 28px -6px rgba(29, 78, 216, 0.16);
+}
+
+.faq-item {
+    border: 1px solid #e2e8f0;
+    border-radius: 0.9rem;
+    background: #ffffff;
+    overflow: hidden;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.faq-item.open {
+    border-color: #93c5fd;
+    box-shadow: 0 10px 24px -8px rgba(29, 78, 216, 0.12);
+}
+
+.faq-trigger {
+    width: 100%;
+    text-align: left;
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    font-weight: 700;
+    font-size: 1.06rem;
+    line-height: 1.45;
+    color: #0f172a;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.faq-icon {
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 9999px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+    transition: transform 0.25s ease, background-color 0.2s ease;
+}
+
+.faq-item.open .faq-icon {
+    transform: rotate(45deg);
+    background: #1d4ed8;
+    color: #ffffff;
+}
+
+/* Reveal Animations */
+.reveal-fade {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.reveal-fade.will-reveal {
+    opacity: 0;
+    transform: translateY(16px);
+}
+
+.reveal-fade.will-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal-fade.will-reveal {
+        opacity: 1;
+        transform: none;
+    }
+    .hero-slide-content {
+        transition: none;
+    }
+    .tribunal-marquee-track {
+        animation: none !important;
+    }
+}
+
+/* ─── Animated Jurisdictions & Forums Ticker Marquee ─── */
+.tribunal-marquee-wrap {
+    overflow: hidden;
+    position: relative;
+    mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+}
+
+.tribunal-marquee-track {
+    display: flex;
+    width: max-content;
+    gap: 0.75rem;
+    animation: tribunalMarquee 42s linear infinite;
+}
+
+.tribunal-marquee-wrap:hover .tribunal-marquee-track {
+    animation-play-state: paused;
+}
+
+@keyframes tribunalMarquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/* ─── Bento Practice Division Showcase Cards ─── */
+.bento-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 1.25rem;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.28s ease, border-color 0.25s ease;
+}
+
+.bento-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 24px 44px -14px rgba(15, 23, 42, 0.14);
+}
+
+.bento-num-watermark {
+    font-family: var(--font-serif);
+    font-weight: 800;
+    line-height: 1;
+    user-select: none;
+    pointer-events: none;
+}
+
+/* ─── Connected 4-Stage Process Progress Rail ─── */
+.process-rail-track {
+    position: relative;
+    height: 4px;
+    background: #e2e8f0;
+    border-radius: 9999px;
+    overflow: hidden;
+}
+
+.process-rail-fill {
+    height: 100%;
+    width: 25%;
+    background: linear-gradient(90deg, #1d4ed8 0%, #9d174d 38%, #059669 72%, #d97706 100%);
+    border-radius: 9999px;
+    transition: width 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ─── Modern Legal Distinction KPI Tiles ─── */
+.distinction-tile {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid #e2e8f0;
+    border-radius: 1.25rem;
+    padding: 1.75rem;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.distinction-tile:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 36px -12px rgba(15, 23, 42, 0.12);
+}
+
+/* ─── Hero & Section Background Glassmorphism Official Logo ─── */
+section > *:not(.hero-glass-orb):not(.glass-section-crest):not(.pointer-events-none):not(.absolute) {
+    position: relative;
+    z-index: 10;
+}
+
+.hero-glass-orb {
+    position: absolute;
+    top: 50%;
+    left: 42%;
+    transform: translate(-50%, -50%);
+    width: clamp(320px, 34vw, 460px);
+    height: clamp(320px, 34vw, 460px);
+    border-radius: 9999px;
+    background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.34), rgba(238, 242, 255, 0.12));
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1.5px solid rgba(167, 139, 250, 0.25);
+    box-shadow: inset 0 0 36px rgba(255, 255, 255, 0.5), 0 20px 50px -12px rgba(91, 33, 182, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2.25rem;
+    pointer-events: none;
+    user-select: none;
+    z-index: 0;
+}
+
+.hero-glass-orb img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0.10;
+}
+
+.glass-section-crest {
+    position: absolute;
+    right: 3%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: clamp(260px, 28vw, 380px);
+    height: clamp(260px, 28vw, 380px);
+    border-radius: 9999px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.32), rgba(243, 232, 255, 0.12));
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(196, 181, 253, 0.25);
+    box-shadow: 0 24px 54px -10px rgba(91, 33, 182, 0.07);
+    padding: 2rem;
+    pointer-events: none;
+    user-select: none;
+    z-index: 0;
+}
+
+.glass-section-crest img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0.08;
+}
+
+/* Global Subtle Ambient Page Watermark */
+section {
+    position: relative;
+    z-index: 1;
+}
+
+.site-bg-watermark {
+    position: fixed;
+    left: 50%;
+    top: 52%;
+    transform: translate(-50%, -50%);
+    width: clamp(340px, 38vw, 520px);
+    height: clamp(340px, 38vw, 520px);
+    border-radius: 9999px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.24), rgba(238, 242, 255, 0.08));
+    border: 1px solid rgba(196, 181, 253, 0.22);
+    padding: 2.5rem;
+    pointer-events: none;
+    user-select: none;
+    z-index: 0;
+}
+
+.site-bg-watermark img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0.055;
+}
+
+@media (max-width: 768px) {
+    .hero-glass-orb {
+        left: 50%;
+        width: 280px;
+        height: 280px;
+    }
+    .glass-section-crest {
+        display: none;
+    }
+}
